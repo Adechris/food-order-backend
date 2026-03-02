@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+# Build output
+/dist
+
+# Uploaded files (if any)
+uploads/
+
+# OS files
+.DS_Store
+
+# TypeScript build
+*.tsbuildinfo
