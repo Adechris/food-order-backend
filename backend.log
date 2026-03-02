@@ -1,0 +1,76 @@
+
+> backend@1.0.0 dev
+> ts-node-dev --respawn src/index.ts
+
+[INFO] 17:14:08 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+Compilation error in /home/user/Desktop/restaurant_hub/backend/src/routes/reportRoutes.ts
+[ERROR] 17:14:13 ⨯ Unable to compile TypeScript:
+src/routes/reportRoutes.ts(3,10): error TS2305: Module '"../middleware/auth"' has no exported member 'authenticateToken'.
+
+[INFO] 17:15:32 Restarting: /home/user/Desktop/restaurant_hub/backend/src/routes/reportRoutes.ts has been modified
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+Server running on port 5000
+Admin connected: I40D-P0Pf1V2YawRAAAB
+Admin connected: 68q0v7I7N3qoSr_jAAAD
+Admin disconnected: 68q0v7I7N3qoSr_jAAAD
+Admin connected: czIJYfWXGfiOTWycAAAF
+Admin disconnected: I40D-P0Pf1V2YawRAAAB
+Admin connected: bMaIQesGtISh4JfmAAAH
+Emitting newOrder event: {
+  id: 11,
+  order_number: 'ORD-544927',
+  customer_id: 9,
+  table_number: 1,
+  total: '9300.00',
+  status: 'pending',
+  created_at: 2026-03-02T16:22:24.000Z,
+  updated_at: 2026-03-02T16:22:24.000Z,
+  customerName: 'Adewale Mark',
+  customerPhone: '08065755656'
+}
+Emitting newOrder event: {
+  id: 12,
+  order_number: 'ORD-626614',
+  customer_id: 10,
+  table_number: 2,
+  total: '5200.00',
+  status: 'pending',
+  created_at: 2026-03-02T16:23:46.000Z,
+  updated_at: 2026-03-02T16:23:46.000Z,
+  customerName: 'Maigara',
+  customerPhone: '08075654344'
+}
+Admin disconnected: czIJYfWXGfiOTWycAAAF
+Admin connected: UTBnPnbmx15YIJp0AAAJ
+Admin disconnected: UTBnPnbmx15YIJp0AAAJ
+Admin connected: r4JZ80MMFAzO_dKWAAAL
+Admin disconnected: r4JZ80MMFAzO_dKWAAAL
+Admin connected: NJn76eGQmZOeNcfnAAAN
+Admin disconnected: NJn76eGQmZOeNcfnAAAN
+Admin connected: oa6SSDmieOPp9JD_AAAP
+Admin disconnected: oa6SSDmieOPp9JD_AAAP
+Admin connected: ldlZdras0bZFN-Y0AAAR
+Admin disconnected: ldlZdras0bZFN-Y0AAAR
+Admin connected: 1Byakv4U7CfGhP0WAAAT
+Admin disconnected: 1Byakv4U7CfGhP0WAAAT
+Admin connected: AMqjA2yUynU_C4g-AAAV
+Admin disconnected: AMqjA2yUynU_C4g-AAAV
+Admin connected: dqQCpSQtbRkMflrIAAAX
+Admin connected: E0CGRk5GEWURFAvJAAAZ
+Admin disconnected: E0CGRk5GEWURFAvJAAAZ
+Admin connected: IUsWB_I2g5A9VigPAAAb
+Admin disconnected: dqQCpSQtbRkMflrIAAAX
+Admin connected: xYFAAX1upShF1I-nAAAd
+Admin disconnected: IUsWB_I2g5A9VigPAAAb
+Admin disconnected: xYFAAX1upShF1I-nAAAd
+Admin connected: ZCvvazbjApHzYWD6AAAf
+Admin disconnected: ZCvvazbjApHzYWD6AAAf
+Admin connected: MPtieW-8621L5WNvAAAh
+Admin connected: rfjcEQUifstzcntZAAAj
+Admin disconnected: MPtieW-8621L5WNvAAAh
+Admin disconnected: bMaIQesGtISh4JfmAAAH
+Admin disconnected: rfjcEQUifstzcntZAAAj
+Admin connected: OfPMzGvDxn_pXD2TAAAm
+Admin connected: KVD8tgS-NDacXuf2AAAn
